@@ -51,9 +51,9 @@ export const projects: Project[] = [
       // { label: "Try it live", href: "https://..." },
     ],
     metrics: [
-      { value: "4", label: "viral PM meters" },
-      { value: "6-slide", label: "auto PDF deck" },
-      { value: "<5s", label: "to first value (demo mode)" },
+      { value: "<5s", label: "to first insight — no signup" },
+      { value: "Share-loop", label: "deck + caption auto-generated" },
+      { value: "Funnel lens", label: "PM critique, not an SEO score" },
     ],
   },
   {
@@ -87,9 +87,9 @@ export const projects: Project[] = [
       { label: "View on GitHub", href: "https://github.com/sohamjanve3/manager-dashboard" },
     ],
     metrics: [
-      { value: "5", label: "data integrations" },
-      { value: "R / Y / G", label: "project health at a glance" },
-      { value: "Every 4h", label: "automatic data sync" },
+      { value: "1 glance", label: "replaces inbox + Jira triage" },
+      { value: "Signal", label: "AI summary over raw threads" },
+      { value: "1 health model", label: "every source feeds one view" },
     ],
   },
   {
@@ -119,9 +119,9 @@ export const projects: Project[] = [
     thinking:
       "The core insight was architectural restraint: the cheapest, most robust coordination mechanism between agents is a plain file a human can also read and edit. I deliberately did not build an inter-agent API — the constraint is the feature.",
     metrics: [
-      { value: "4+", label: "agents in one cockpit" },
-      { value: "$0", label: "spent on context hand-offs" },
-      { value: "1 file", label: "shared source of truth" },
+      { value: "$0", label: "to pass context between agents" },
+      { value: "1 file", label: "is the whole coordination layer" },
+      { value: "Config", label: "adds an agent — no new code" },
     ],
   },
   {
@@ -154,9 +154,9 @@ export const projects: Project[] = [
       { label: "View on GitHub", href: "https://github.com/sohamjanve3/reform-health-app" },
     ],
     metrics: [
-      { value: "3", label: "swappable AI providers" },
-      { value: "Local-first", label: "→ Postgres deploy path" },
-      { value: "Hybrid", label: "rule-based + AI coaching" },
+      { value: "1 job", label: "scoped tight, solved fully" },
+      { value: "Any LLM", label: "Claude / GPT / Gemini — no lock-in" },
+      { value: "Offline-safe", label: "rule-based core, AI optional" },
     ],
   },
   {
@@ -187,8 +187,9 @@ export const projects: Project[] = [
       { label: "View on GitHub", href: "https://github.com/sohamjanve3/assethub-ai" },
     ],
     metrics: [
-      { value: "1 hub", label: "for fragmented sources" },
-      { value: "Niche ICP", label: "interior designers" },
+      { value: "1 ICP", label: "one workflow, solved deeply" },
+      { value: "Zero setup", label: "local fallback, no keys needed" },
+      { value: "Ask, don't filter", label: "plain-language search" },
     ],
   },
 ];
